@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DisplayLab — Data Display Patterns · MGuhlin.org</title>
-<meta name="description" content="Explore 32 data display patterns with live examples, copy-ready AI prompts, and practical hosting guidance. By Miguel Guhlin.">
+<meta name="description" content="Search 36 data display patterns with live examples, copy-ready AI prompts, CRAFT guidance, and practical hosting advice. By Miguel Guhlin.">
 <meta name="theme-color" content="#102a54">
 <meta property="og:title" content="DisplayLab — Data Display Patterns">
 <meta property="og:description" content="Find a clear way to show your data. Live examples, ready-to-copy prompts, and hosting guidance.">
@@ -135,16 +135,16 @@
   .host-table .no { color: var(--red); font-weight: 700; }
   .host-table .maybe { color: var(--amber); font-weight: 700; }
 
-  /* VIBES */
-  .vibes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
-  .vibes-card { background: var(--white); border: 1.5px solid var(--border); border-radius: 12px; padding: 20px 18px; text-align: center; }
-  .vibes-letter { width: 52px; height: 52px; border-radius: 50%; background: var(--navy); color: var(--silver); font-family: Georgia, "Times New Roman", serif; font-size: 1.7rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; }
-  .vibes-card:nth-child(2) .vibes-letter { background: var(--teal); color: var(--white); }
-  .vibes-card:nth-child(3) .vibes-letter { background: var(--silver); color: var(--navy-dark); }
-  .vibes-card:nth-child(4) .vibes-letter { background: var(--navy-mid); color: var(--white); }
-  .vibes-card:nth-child(5) .vibes-letter { background: var(--navy-dark); color: var(--silver); }
-  .vibes-card h4 { font-family: Georgia, "Times New Roman", serif; color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
-  .vibes-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
+  /* CRAFT */
+  .craft-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+  .craft-card { background: var(--white); border: 1.5px solid var(--border); border-radius: 12px; padding: 20px 18px; text-align: center; }
+  .craft-letter { width: 52px; height: 52px; border-radius: 50%; background: var(--navy); color: var(--silver); font-family: Georgia, "Times New Roman", serif; font-size: 1.7rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; }
+  .craft-card:nth-child(2) .craft-letter { background: var(--teal); color: var(--white); }
+  .craft-card:nth-child(3) .craft-letter { background: var(--silver); color: var(--navy-dark); }
+  .craft-card:nth-child(4) .craft-letter { background: var(--navy-mid); color: var(--white); }
+  .craft-card:nth-child(5) .craft-letter { background: var(--navy-dark); color: var(--silver); }
+  .craft-card h4 { font-family: Georgia, "Times New Roman", serif; color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
+  .craft-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
 
   .code-md { background: #0b1d33; border-radius: 11px; padding: 0; overflow: hidden; margin: 18px 0; }
   .code-md .cm-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: rgba(255,255,255,0.05); }
@@ -353,6 +353,49 @@
   .site-header .hero-tagline { color:var(--navy);font-size:1.3rem;font-weight:600;margin-top:14px; }
   .site-header .byline { font-size:.82rem;margin-top:20px; }
   .hero-actions { display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:24px;font-size:.88rem;font-weight:600; }
+  .pattern-finder { padding:24px;background:white;border:1px solid var(--border);border-radius:8px;margin-bottom:36px; }
+  .pattern-finder h2 { color:var(--navy);font-size:1.5rem;margin-bottom:8px; }
+  .pattern-finder label { display:block;font-size:.9rem;font-weight:600;color:var(--text-muted);margin-bottom:8px; }
+  .search-controls { display:flex;gap:10px; }
+  #pattern-search { min-width:0;flex:1;width:100%;font:inherit;padding:12px;border:1px solid var(--steel);border-radius:6px;color:var(--text);background:white; }
+  #clear-search { font:inherit;padding:10px 14px;background:var(--off-white);color:var(--navy);border:1px solid var(--border);border-radius:6px;cursor:pointer; }
+  #search-count { margin-top:10px;font-size:.85rem;color:var(--text-muted); }
+  .search-results-list { list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;margin-top:18px; }
+  .search-results-list a { display:block;height:100%;padding:16px;background:var(--off-white);border:1px solid var(--border);border-radius:6px;text-decoration:none;color:var(--navy); }
+  .search-results-list a:hover { border-color:var(--steel);background:var(--silver-pale); }
+  .search-results-list strong,.search-results-list span,.search-results-list small { display:block; }
+  .search-results-list span { font-size:.85rem;margin-top:5px;color:var(--text-muted); }
+  .search-results-list small { margin-top:10px;color:var(--navy-mid);font-weight:600; }
+  .chart-row-label { display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;font-size:.85rem;margin-bottom:10px; }
+  .chart-row-label span { color:var(--text-muted); }
+  .chart-axis { display:flex;justify-content:space-between;font-size:.75rem;color:var(--text-muted);margin-top:10px; }
+  .bullet-item { margin:22px 0; }
+  .bullet-track { height:30px;position:relative;background:var(--pale-navy);border-radius:3px; }
+  .bullet-track i { position:absolute;top:9px;height:12px;background:var(--navy); }
+  .bullet-track b { position:absolute;top:-3px;bottom:-3px;border-left:3px solid var(--navy-dark); }
+  .pair-row { margin:22px 0; }
+  .pair-track { position:relative;height:24px;margin:0 9px;background:linear-gradient(transparent 11px,var(--border) 11px,var(--border) 13px,transparent 13px); }
+  .pair-track i { position:absolute;top:10px;height:4px;background:var(--steel); }
+  .pair-track b { position:absolute;top:4px;width:16px;height:16px;border-radius:50%;transform:translateX(-50%); }
+  .pair-a { background:var(--navy);border:2px solid var(--navy); }
+  .pair-b { background:white;border:3px solid var(--teal); }
+  .survey-legend { display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.75rem;color:var(--text-muted);margin:16px 0; }
+  .survey-legend span { display:flex;align-items:center;gap:6px; }
+  .survey-legend i { display:inline-block;width:12px;height:12px; }
+  .strong-negative { background:#8b4b16; } .negative { background:#d4a574; }
+  .positive { background:#6f8faf; } .strong-positive { background:#102a54; }
+  .survey-row { margin:22px 0; } .survey-row strong { font-size:.9rem; }
+  .survey-row p { font-size:.78rem;color:var(--text-muted);margin-top:8px; }
+  .diverge { display:flex;position:relative;margin-top:10px; }
+  .diverge::after { content:'';position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--navy); }
+  .diverge-left,.diverge-right { display:flex;flex:1;min-width:0;height:24px; }
+  .diverge-left { justify-content:flex-end; }
+  .diverge i { flex-shrink:0; }
+  .multiples-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:18px; }
+  .multiple-panel { padding:14px;border:1px solid var(--border);border-radius:8px;background:white; }
+  .multiple-panel figcaption { font-weight:700;color:var(--navy);margin-bottom:10px; }
+  .multiple-panel svg { width:100%;height:auto;display:block; }
+  .multiple-panel p { font-size:.78rem;color:var(--text-muted);margin-top:8px; }
   .hero-primary { display:inline-block;background:var(--navy);color:white;padding:11px 18px;border-radius:8px;text-decoration:none; }
   .hero-visual { background:white;border:1px solid var(--border);border-radius:8px;padding:26px; }
   .visual-top { display:flex;justify-content:space-between;gap:12px;font-size:.6rem;letter-spacing:.08em;color:var(--text-muted); }
@@ -368,9 +411,12 @@
   .pattern-head h3,h2.section-title,h3.sub-title { font-family:Aptos,"Segoe UI",system-ui,sans-serif;font-weight:700; }
   .pattern-head h3 { font-size:1.5rem; }
   .pattern-card { scroll-margin-top:76px; }
+  [hidden] { display:none!important; }
   .demo-wrap { overflow-x:auto; }
   .table-scroll { max-width:100%;overflow-x:auto; }
   .table-scroll table { min-width:540px; }
+  .host-table caption { text-align:left;color:var(--text-muted);padding:12px 0;font-size:.85rem;font-weight:600; }
+  .host-table tbody th { background:var(--off-white);color:var(--navy);vertical-align:top;font-size:.84rem;letter-spacing:normal;border-top:1px solid var(--border); }
   .compare-table caption { text-align:left;color:var(--text-muted);padding-bottom:12px;font-size:.82rem; }
   .compare-table tbody th,.compare-table tfoot th { background:var(--off-white);color:var(--navy);text-align:left;padding:9px 12px;border-top:1px solid var(--border); }
   .compare-table tfoot td { font-weight:700;background:var(--pale-navy); }
@@ -417,7 +463,7 @@
         <span class="site-badge">A field guide to data displays</span>
         <h1>Display<span>Lab</span></h1>
         <p class="hero-tagline">Give your data a clear voice.</p>
-        <p>Explore 32 ways to present information, from a simple comparison table to interactive charts. Try an example, copy its AI prompt, and build a display that fits your audience.</p>
+        <p>Explore 36 ways to present information, from a simple comparison table to interactive charts. Try an example, copy its AI prompt, and build a display that fits your audience.</p>
         <p class="byline">Miguel Guhlin · Founder/CEO, Nepantla Innovation</p>
         <div class="hero-actions"><a class="hero-primary" href="#easy">Explore the patterns ↓</a><a href="#hosting">Find your hosting option →</a></div>
       </div>
@@ -437,7 +483,7 @@
     <a class="nav-tab" data-page="medium" href="#medium">Medium Patterns</a>
     <a class="nav-tab" data-page="charts" href="#charts">Charts &amp; KPIs</a>
     <a class="nav-tab" data-page="hosting" href="#hosting">Hosting Guide</a>
-    <a class="nav-tab" data-page="vibes" href="#vibes">VIBES Framework</a>
+    <a class="nav-tab" data-page="craft" href="#craft">CRAFT Framework</a>
   </div>
 </nav>
 
@@ -445,10 +491,17 @@
 
 <!-- ===================== HOME ===================== -->
 <section class="page active" id="page-home">
+  <div class="pattern-finder" role="search" aria-label="Find a data display pattern">
+    <h2>Find a pattern</h2>
+    <label for="pattern-search">Search by name, purpose, or data type</label>
+    <div class="search-controls"><input id="pattern-search" type="search" placeholder="Try vendors, survey, target, or trends" aria-controls="pattern-results" aria-describedby="search-count" autocomplete="off"><button id="clear-search" type="button">Clear</button></div>
+    <p id="search-count" role="status" aria-live="polite" aria-atomic="true">Search all 36 patterns across every tier.</p>
+    <div id="pattern-results" hidden></div>
+  </div>
   <h2 class="section-title">What is a data display pattern?</h2>
   <p class="lead">A data display pattern is a reusable way of arranging information so a reader can understand it at a glance. The same numbers can land as a wall of text or as a clean set of cards, a bar chart, or a flip card that hides detail until someone wants it. The pattern is the structure, not the data.</p>
 
-  <p class="section-intro">This guide focuses on patterns that live inside one HTML file with no build step and no backend. That matters because the place you embed a page decides what survives. WordPress strips inline scripts for many users. Google Sites sandboxes everything in an iframe. GitHub Pages serves whatever you give it. So the real measure of difficulty here is not how clever the code is. It is how many extra libraries the pattern needs, and whether those libraries get stripped out by your host.</p>
+  <p class="section-intro">Most examples use one HTML file with no build step or backend. Static hosts such as GitHub Pages, Netlify, and Cloudflare can serve these projects. Classroom platforms and embeds may restrict scripts, styles, SVG, or network access. Choose a pattern, then use the Hosting Guide to match its requirements to your destination.</p>
 
   <div class="stat-strip">
     <div class="stat-pill total"><div class="sp-num" id="countTotal">—</div><div class="sp-lab">Patterns total</div></div>
@@ -473,12 +526,12 @@
   <h3 class="sub-title">Glossary</h3>
   <dl class="glossary">
     <div class="gloss-item"><dt>Self-contained HTML</dt><dd>A single .html file holding its own CSS and JavaScript, with no external dependencies except optional web fonts.</dd></div>
-    <div class="gloss-item"><dt>Custom HTML block</dt><dd>The WordPress Gutenberg block that lets you paste raw HTML into a page. It keeps markup and CSS but strips inline scripts on save for most roles.</dd></div>
+    <div class="gloss-item"><dt>Custom HTML block</dt><dd>A WordPress block for adding markup. Allowed styles, scripts, and iframe tags depend on your publishing capabilities and site policy.</dd></div>
     <div class="gloss-item"><dt>iframe embed</dt><dd>A page nested inside another page in a sandboxed frame. Google Sites and many platforms use this. It is the most reliable way to keep your JavaScript intact.</dd></div>
-    <div class="gloss-item"><dt>KSES filtering</dt><dd>The WordPress security layer that removes script tags and unsafe attributes when a non-admin saves content.</dd></div>
+    <div class="gloss-item"><dt>KSES filtering</dt><dd>WordPress content filtering that removes disallowed tags and attributes when the publisher lacks the required capabilities.</dd></div>
     <div class="gloss-item"><dt>CDN</dt><dd>Content Delivery Network. A public host for shared assets such as Google Fonts or a charting library, loaded by URL.</dd></div>
     <div class="gloss-item"><dt>KPI</dt><dd>Key Performance Indicator. A single headline metric that signals whether something is on track, often shown as a big number with a trend.</dd></div>
-    <div class="gloss-item"><dt>CSS only</dt><dd>A pattern built with styling and markup alone, no scripting. The safest tier because nothing can be stripped.</dd></div>
+    <div class="gloss-item"><dt>CSS only</dt><dd>A pattern using markup and styles without scripts. It has fewer dependencies, but its destination must still allow the required CSS and HTML.</dd></div>
     <div class="gloss-item"><dt>Scroll-spy</dt><dd>Navigation that highlights the section currently in view as the reader scrolls.</dd></div>
     <div class="gloss-item"><dt>conic-gradient</dt><dd>A CSS gradient that sweeps around a center point, used to fake donut and gauge charts without any library.</dd></div>
     <div class="gloss-item"><dt>localStorage</dt><dd>Browser storage that persists data on the reader's device. Often blocked inside sandboxed iframes.</dd></div>
@@ -500,87 +553,101 @@
 <!-- ===================== MEDIUM ===================== -->
 <section class="page" id="page-medium">
   <h2 class="section-title">Medium Patterns <span class="count-badge" id="secMedium"></span></h2>
-  <p class="section-intro">These need a little vanilla JavaScript for filtering, switching, or animation. No external library. They run fine on GitHub Pages and inside iframe embeds. In WordPress, use an iframe rather than a Custom HTML block, since inline scripts get stripped on save.</p>
+  <p class="section-intro">These use a little vanilla JavaScript for filtering, switching, or animation. Static hosting is a good fit. For WordPress, Google Sites, and an LMS, check script and iframe permissions; use an approved embed or share the published link.</p>
   <div id="mediumMount"></div>
 </section>
 
 <!-- ===================== CHARTS & KPIs ===================== -->
 <section class="page" id="page-charts">
   <h2 class="section-title">Charts and KPIs <span class="count-badge" id="secCharts"></span></h2>
-  <p class="section-intro">Charts split into two camps. CSS and SVG charts stay self-contained and survive everywhere. Library charts like Chart.js or D3 look richer but pull in an external script that strict hosts block or sandbox. KPIs are the easiest win of all and belong on almost every dashboard.</p>
+  <p class="section-intro">CSS and inline SVG charts can stay self-contained. Library charts require additional scripts and may need network access. Choose a chart that answers your reader’s question, preserves comparable scales, and works within your host’s restrictions.</p>
   <div id="chartsMount"></div>
 </section>
 
 <!-- ===================== HOSTING ===================== -->
 <section class="page" id="page-hosting">
   <h2 class="section-title">Hosting Guide</h2>
-  <p class="section-intro">The same file behaves differently depending on where you embed it. This is the real source of difficulty. Match your pattern tier to your host before you build.</p>
+  <p class="section-intro">Choose where to publish your project, then decide how readers will reach it. These options follow Miguel Guhlin’s <a href="https://mguhlin.org/blog/2026-12-01-beyond-vibe-coding-where-to-publish-your-teacher-created-projects/">Beyond Vibe Coding: Where to Publish Your Teacher-Created Projects</a>. Start with your district’s approved options for classroom use.</p>
 
-  <div class="table-scroll" tabindex="0" role="region" aria-label="Hosting compatibility"><table class="host-table">
+  <h3 class="sub-title">Places to publish</h3>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Vibe-coded publishing options"><table class="host-table" id="publishing-options">
+    <caption>Match the host to the project you want to share</caption>
     <thead>
-      <tr><th>Host</th><th>CSS-only (Easy)</th><th>Vanilla JS (Medium)</th><th>Library charts (Hard)</th><th>Best method</th></tr>
+      <tr><th scope="col">Option</th><th scope="col">Good fit</th><th scope="col">How to publish</th><th scope="col">What to consider</th></tr>
     </thead>
     <tbody>
-      <tr><td><strong>GitHub Pages</strong></td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td>Upload the file directly. Nothing is stripped.</td></tr>
-      <tr><td><strong>Google Sites</strong></td><td class="yes">Yes</td><td class="yes">Yes</td><td class="maybe">Usually</td><td>Insert &gt; Embed &gt; Code. Runs in a sandboxed iframe. Avoid localStorage.</td></tr>
-      <tr><td><strong>WordPress Custom HTML block</strong></td><td class="yes">Yes</td><td class="no">Scripts stripped</td><td class="no">Scripts stripped</td><td>Fine for CSS-only. For anything with JS, host the file elsewhere and iframe it in.</td></tr>
-      <tr><td><strong>WordPress (iframe embed)</strong></td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td>Host the file on GitHub Pages, then embed with an iframe block.</td></tr>
-      <tr><td><strong>LMS (Canvas, Schoology, etc.)</strong></td><td class="yes">Yes</td><td class="maybe">Often</td><td class="maybe">Varies</td><td>Use the iframe or external-tool option. Inline JS support varies by platform.</td></tr>
+      <tr><th scope="row">District web server</th><td>School-approved tools and local support</td><td>Ask the technology team for space and its upload process.</td><td>Confirm approvals, access, support, and how changes will be maintained.</td></tr>
+      <tr><th scope="row"><a href="https://teacherhive.app/">TeacherHive ↗</a></th><td>Teacher-made HTML apps and educator discovery</td><td>Paste HTML or submit an app link; hosted apps use apphive.us.</td><td>Check available file storage, visibility, and the features included in your plan.</td></tr>
+      <tr><th scope="row"><a href="https://www.noodlet.com/">Noodlet ↗</a></th><td>Delivering interactive HTML lessons to a class</td><td>Upload the HTML, assign it, and share a class link or QR code.</td><td>The provider describes a sandbox without lesson network access. Package needed assets; CDN-dependent charts may not run.</td></tr>
+      <tr><th scope="row"><a href="https://kliv.dev/">Kliv ↗</a></th><td>Building and hosting more complex applications</td><td>Describe and build the app within its integrated platform.</td><td>This is a build-and-host option, rather than simply an HTML upload. Evaluate data handling and account requirements for your use.</td></tr>
+      <tr><th scope="row"><a href="https://app.netlify.com/drop">Netlify Drop ↗</a></th><td>Quick static HTML projects</td><td>Drag a project folder containing index.html and its assets into the upload area.</td><td>Manual uploads publish prepared files. Upload a revised folder for changes, or use a repository workflow. <a href="https://docs.netlify.com/deploy/create-deploys/">Deployment guide</a>.</td></tr>
+      <tr><th scope="row"><a href="https://pages.github.com/">GitHub Pages ↗</a></th><td>Collections with version history and repeatable publishing</td><td>Put the HTML and assets in a repository; configure Pages to publish a branch or workflow.</td><td>Static HTML, CSS, and browser JavaScript; server-side code needs separate services. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site">Setup guide</a>.</td></tr>
+      <tr><th scope="row"><a href="https://pages.cloudflare.com/">Cloudflare Pages ↗</a></th><td>Static projects with uploads or repository deployments</td><td>Use direct upload for prepared files or a Git integration for automated builds.</td><td>Choose the project workflow carefully. Cloudflare’s docs also point new static projects to Workers Static Assets. <a href="https://developers.cloudflare.com/pages/get-started/direct-upload/">Deployment options</a>.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub-title">Embed or link from your teaching space</h3>
+  <p class="section-intro">A publishing host stores and serves the project. An embed displays it inside another page. A shared file is a download, not automatically a hosted website.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Embedding and sharing options"><table class="host-table">
+    <caption>Ways to bring a published project to your audience</caption>
+    <thead><tr><th scope="col">Destination</th><th scope="col">Approach</th><th scope="col">Check before sharing</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Google Sites</th><td>Use Insert → Embed with a published URL or permitted embed code.</td><td>Test frame restrictions, controls, external assets, storage behavior, and embed height. If embedding is blocked, share the link.</td></tr>
+      <tr><th scope="row">WordPress</th><td>Use permitted Custom HTML or embed an externally hosted project where your site allows it.</td><td>Allowed CSS, scripts, SVG, and iframes depend on capabilities and site policy. Unfiltered HTML permissions matter; test after saving. <a href="https://wordpress.org/documentation/article/custom-html/">Custom HTML documentation</a>.</td></tr>
+      <tr><th scope="row">Google Classroom or an LMS</th><td>Post the published link, or use an approved iframe or external-tool option.</td><td>Test as a student on a school-issued device. Platform and district permissions determine what runs.</td></tr>
+      <tr><th scope="row">Drive or approved file sharing</th><td>Distribute the HTML and any required assets as downloadable files.</td><td>Recipients must download and open them in a compatible browser. A preview or sharing URL may not execute the app.</td></tr>
     </tbody>
   </table></div>
 
   <div class="callout">
     <span class="co-icon">🛡️</span>
-    <div><h4>The one rule that prevents most heartache</h4><p>If your pattern uses any JavaScript and your destination is WordPress, do not paste it into a Custom HTML block. Host the file on GitHub Pages and pull it in with an iframe. The iframe keeps your script intact because it is a separate document.</p></div>
+    <div><h4>Fortify, then transfer</h4><p>Check functionality, accuracy, accessibility, privacy, and security. Retain attribution and licensing, keep a backup, and test the published version. For classroom use, obtain district approval. Explore the <a href="https://mguhlin.github.io/vcc/">Vibe-Coding Center’s reusable guides</a>.</p></div>
   </div>
 
   <div class="callout">
     <span class="co-icon">📐</span>
-    <div><h4>Sizing an iframe embed</h4><p>Sandboxed embeds do not auto-grow to fit content. Set an explicit height on the iframe, or design the pattern to a fixed height. For Google Sites, drag the embed handles after inserting.</p></div>
+    <div><h4>Size and test the embed</h4><p>Set a suitable iframe height and test it on a phone. In Google Sites, adjust the embed handles as needed. Check that the host permits framing; offer a direct link when it does not.</p></div>
   </div>
 </section>
 
-<!-- ===================== VIBES ===================== -->
-<section class="page" id="page-vibes">
-  <h2 class="section-title">VIBES for Data Display Patterns</h2>
-  <p class="section-intro">VIBES is a five-step checklist for building a data display with AI. It is the same spirit as the marketing version, adapted so the output is a clean, embeddable visualization rather than a campaign.</p>
+<!-- ===================== CRAFT ===================== -->
+<section class="page" id="page-craft">
+  <h2 class="section-title">CRAFT for Data Display Patterns</h2>
+  <p class="section-intro">Use Miguel Guhlin’s CRAFT framework to move from a question to a useful, tested data display. These examples apply its five steps to the patterns in DisplayLab.</p>
 
-  <div class="vibes-grid">
-    <div class="vibes-card"><div class="vibes-letter">V</div><h4>Vision</h4><p>Name the one question the reader should answer in five seconds, the audience, and where it will be embedded.</p></div>
-    <div class="vibes-card"><div class="vibes-letter">I</div><h4>Instruct</h4><p>Give the AI the pattern, the host, the brand colors, and the rule that it must be one self-contained file.</p></div>
-    <div class="vibes-card"><div class="vibes-letter">B</div><h4>Build</h4><p>Paste your data or a public source link. Ask for a first version of just the display, no extras.</p></div>
-    <div class="vibes-card"><div class="vibes-letter">E</div><h4>Evaluate</h4><p>Check accuracy, readability on mobile, and whether it survives your host. Test the embed before trusting it.</p></div>
-    <div class="vibes-card"><div class="vibes-letter">S</div><h4>Ship</h4><p>Embed it, set the iframe height, and confirm the live page renders the same as the preview.</p></div>
+  <div class="craft-grid">
+    <div class="craft-card"><div class="craft-letter">C</div><h4>Clarify</h4><p>Define the question, the intended reader, and the decision your display should support.</p></div>
+    <div class="craft-card"><div class="craft-letter">R</div><h4>Resource</h4><p>Gather the data, source links, visual assets, and publishing requirements before building.</p></div>
+    <div class="craft-card"><div class="craft-letter">A</div><h4>Assemble</h4><p>Choose a pattern, give Gen AI the evidence and constraints, and refine a working version.</p></div>
+    <div class="craft-card"><div class="craft-letter">F</div><h4>Fortify</h4><p>Check calculations, labels, accessibility, functionality, security, and privacy.</p></div>
+    <div class="craft-card"><div class="craft-letter">T</div><h4>Transfer</h4><p>Publish with attribution, test the shared link or embed, and plan how to maintain it.</p></div>
   </div>
 
-  <p class="section-intro" style="margin-top:8px">Below is the framework in a markdown code block, ready to drop into your image generator or documentation.</p>
+  <p class="section-intro">Read the original framework in <a href="https://mguhlin.org/blog/2026-12-08-vibe-coding-evolution-from-chatbot-to-software-creator/">Vibe-Coding Evolution: From Chatbot to Software Creator</a>. For publishing guidance, see <a href="https://mguhlin.org/blog/2026-12-01-beyond-vibe-coding-where-to-publish-your-teacher-created-projects/">Beyond Vibe Coding</a>.</p>
+  <p class="section-intro" style="margin-top:8px">Copy this Markdown checklist into your AI conversation or project documentation.</p>
 
   <div class="code-md">
-    <div class="cm-top"><span class="cm-label">Markdown — VIBES Framework for Data Display Patterns</span><button class="copy-btn" data-copy="vibesMd">Copy</button></div>
-    <pre id="vibesMd"># VIBES Framework for Data Display Patterns
-**Turning raw data into a clean, embeddable visualization with AI**
+    <div class="cm-top"><span class="cm-label">Markdown — CRAFT Framework for Data Displays</span><button class="copy-btn" data-copy="craftMd">Copy</button></div>
+    <pre id="craftMd"># CRAFT for Data Display Patterns
+An application of Miguel Guhlin’s CRAFT framework to data visualization.
 
-Use VIBES as a simple checklist for building data displays with AI.
+## C — Clarify
+State the problem, audience, and decision. Example: compare three vendors using the same criteria so a team can discuss its options.
 
-## V — Vision
-Name the one question the reader should answer at a glance, the audience, and the destination (GitHub Pages, Google Sites, WordPress, an LMS). Example: show three years of enrollment so a board member sees the trend instantly.
+## R — Resource
+Supply the dataset, definitions, units, evidence links, and any approved images. Identify missing information and hosting constraints. Use fictional or anonymized data when appropriate.
 
-## I — Instruct
-Give the AI the context it needs: the chosen pattern, the host, the brand colors, and the constraint that the output must be one self-contained HTML file with no frameworks. Example: build a CSS-only bar chart in MGuhlin navy, steel, and silver for a WordPress Custom HTML block.
+## A — Assemble
+Choose a DisplayLab pattern and adapt its prompt. Ask Gen AI for one HTML file with embedded CSS and only the JavaScript needed. Use MGuhlin navy #102a54, steel #6f8faf, and silver #c8d2dc. Refine one issue at a time.
 
-## B — Build
-Provide the data. Paste a table, point at a public source, or share a link to an article you want visualized. Ask for a first version of the display only, one pattern at a time.
+## F — Fortify
+Verify values, formulas, scales, and source claims. Test controls, keyboard access, contrast, and phone readability. Review security and privacy; remove secrets and unnecessary personal data. Never invent missing evidence.
 
-## E — Evaluate
-Check the numbers, the labels, mobile readability, and color contrast. Confirm it survives the host: a Custom HTML block strips scripts, an iframe keeps them. Fix one thing at a time.
+## T — Transfer
+Choose an appropriate host, retain attribution and licensing, and test the published URL and embed. Keep editable source files, provide context for readers, and arrange feedback and maintenance.
 
-## S — Ship
-Embed the file, set an explicit iframe height so it is not cut off, and load the live page to confirm it renders the same as the preview. Track whether readers act on what they see.
-
-> In practice, VIBES moves you from a screenshot of a spreadsheet to a purposeful display.
-> Frame it, feed it, build it, check it, embed it.
-
-Citation: Miguel Guhlin (https://mguhlin.org)</pre>
+Source: Miguel Guhlin, “Vibe-Coding Evolution: From Chatbot to Software Creator”
+https://mguhlin.org/blog/2026-12-08-vibe-coding-evolution-from-chatbot-to-software-creator/</pre>
   </div>
 </section>
 
@@ -598,11 +665,13 @@ Citation: Miguel Guhlin (https://mguhlin.org)</pre>
 const navBar = document.getElementById('navBar');
 function route(){
   const hash = location.hash.slice(1);
+  // Keep previously shared framework bookmarks working.
+  if (['vibes','page-vibes','vibesMd'].includes(hash)) { location.replace('#craft'); return; }
   const target = document.getElementById(hash);
   const section = target?.closest('.page');
   const requested = hash.replace(/^page-/, '');
   const page = section ? section.id.replace('page-', '') :
-    (['easy','medium','charts','hosting','vibes'].includes(requested) ? requested : 'home');
+    (['easy','medium','charts','hosting','craft'].includes(requested) ? requested : 'home');
   document.querySelectorAll('.nav-tab').forEach(t => {
     const active = t.dataset.page === page;
     t.classList.toggle('active', active);
@@ -648,7 +717,7 @@ const patterns = [
   {
     tier: 'easy', id: 'flip', name: 'Card Flip',
     desc: 'A card that flips on hover or click to reveal detail on the back. Good for a headline number with an explanation behind it.',
-    best: 'Anywhere. CSS transforms only. Survives WordPress Custom HTML, Google Sites, and GitHub Pages with no changes.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. CSS handles the transform; click toggling in this demo uses JavaScript. See the Hosting Guide.',
     sources: [['paste','Paste a short list of label / detail pairs'],['open','Any small fact set you already have']],
     demo: `<div tabindex="0" role="button" class="flip" onclick="this.classList.toggle('flipped')">
       <div class="flip-inner">
@@ -670,7 +739,7 @@ Data (label, number, back-of-card explanation):
   {
     tier: 'easy', id: 'accordion', name: 'Accordion / Collapsible Sections',
     desc: 'Stacked sections that expand one at a time. Best for dense reference data a reader scans selectively.',
-    best: 'Anywhere. Uses the native details and summary elements, so zero JavaScript. Perfect for WordPress Custom HTML blocks.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Native details and summary elements need no JavaScript. See the Hosting Guide.',
     sources: [['paste','Paste headings with their body text'],['link','Link an article and ask for it summarized into collapsible sections']],
     demo: `<details class="acc-item" open><summary>What counts as Surface learning?</summary><div class="acc-body">Building foundational facts and skills. Effect size around 0.54.</div></details>
       <details class="acc-item"><summary>What counts as Deep learning?</summary><div class="acc-body">Connecting ideas and relating concepts to one another.</div></details>
@@ -686,7 +755,7 @@ Data (each item is a heading and its body):
   {
     tier: 'easy', id: 'progress', name: 'Progress Bars',
     desc: 'Horizontal bars comparing values against a whole. The fastest way to show proportion or completion.',
-    best: 'Anywhere. Pure CSS widths. No scripting, so nothing gets stripped on any host.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Static bars need CSS but no JavaScript. See the Hosting Guide.',
     sources: [['paste','Paste label and percentage pairs'],['open','Survey results, completion rates, budget shares']],
     demo: `<div class="bar-row"><span class="b-label">ChatGPT</span><div class="bar-track"><div class="bar-fill" style="width:82%">82%</div></div></div>
       <div class="bar-row"><span class="b-label">Gemini</span><div class="bar-track"><div class="bar-fill" style="width:61%">61%</div></div></div>
@@ -694,7 +763,7 @@ Data (each item is a heading and its body):
     prompt: `Build a single self-contained HTML file with horizontal progress bars.
 Each row has a label, a track, and a filled portion sized by CSS width with the percentage shown inside the fill.
 Pure CSS, no JavaScript. MGuhlin navy #102a54 gradient fills, silver #c8d2dc reserved for any highlighted bar.
-Responsive and safe for a WordPress Custom HTML block.
+Responsive. Confirm your destination allows the required HTML and CSS.
 
 Data (label, percentage):
 [PASTE LABEL AND PERCENTAGE PAIRS — e.g. "ChatGPT, 82" / "Gemini, 61"]`
@@ -712,7 +781,8 @@ Data (label, percentage):
       <tr><th scope="row">Affordability</th><td>25%</td><td>5</td><td>3</td><td>4</td></tr></tbody>
       <tfoot><tr><th scope="row">Weighted score / 5</th><td>100%</td><td>3.90</td><td>4.15</td><td>3.95</td></tr></tfoot>
       </table></div>
-      <p class="demo-note">Weighted score = sum of each rating × its weight. Agree on weights before scoring. Record evidence for each rating and assess must-have requirements separately as pass/fail. A total supports discussion; it does not replace judgment. <a href="https://asq.org/quality-resources/decision-matrix">Decision matrix method (ASQ) ↗</a></p>`,
+      <p class="demo-note">Weighted score = sum of each rating × its weight. Agree on weights before scoring. Record evidence for each rating and assess must-have requirements separately as pass/fail. A total supports discussion; it does not replace judgment. <a href="https://asq.org/quality-resources/decision-matrix">Decision matrix method (ASQ) ↗</a></p>
+      <p class="demo-note"><a href="examples/districtlens/">Try DistrictLens: an editable AI governance vendor comparison ↗</a>. Adjust weights, inspect evidence, apply must-have checks, and export your review.</p>`,
     prompt: `Build one self-contained HTML file with a vendor comparison matrix.
 Put vendors in columns and the same evaluation criteria in rows. Show comparable facts with units and evidence links. For judgments, define a consistent 1–5 scale where 5 is always most favorable.
 If weights are supplied, verify they add up to 100%, show the formula, and calculate each weighted total. Label missing evidence as unknown; never invent a rating. Show required criteria as separate pass/fail gates so a high total cannot hide a failed requirement.
@@ -724,7 +794,7 @@ Data:
   {
     tier: 'easy', id: 'hotspot', name: 'Image / Diagram Hotspots',
     desc: 'Clickable or hover points on a graphic that reveal a label. Good for annotated diagrams and maps.',
-    best: 'Anywhere with hover-only tooltips (pure CSS). Click-to-reveal versions need a touch of JavaScript, so treat those as Medium for WordPress.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Hover/focus tooltips can use CSS; click-to-reveal versions need JavaScript. See the Hosting Guide.',
     sources: [['paste','Paste point positions and their labels'],['open','Annotate a diagram or floor plan you provide']],
     demo: `<div class="hotspot-wrap">
       <div class="hotspot" data-tip="Empower and Engage" style="top:20px;left:24px">1</div>
@@ -742,7 +812,7 @@ Data (marker number, x/y position, label):
   {
     tier: 'easy', id: 'radial', name: 'Radial Progress Ring',
     desc: 'A circular progress indicator built from a CSS conic-gradient. Best for a single completion percentage that reads at a glance.',
-    best: 'Anywhere. The ring is pure CSS conic-gradient with no script, so it survives WordPress Custom HTML, Google Sites, and GitHub Pages.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. The ring uses a CSS conic gradient without a charting library. See the Hosting Guide.',
     sources: [['paste','Paste a label and a percentage'],['open','Completion rates, goal progress, readiness scores']],
     demo: `<div class="radial-row">
       <div class="radial-item"><div class="radial" style="background:conic-gradient(var(--navy) 0% 78%, var(--border) 78% 100%)"><div class="r-val">78%</div></div><div class="r-label">Training complete</div></div>
@@ -752,7 +822,7 @@ Data (marker number, x/y position, label):
     prompt: `Build a single self-contained HTML file with radial progress rings.
 Each ring is a circle filled by a CSS conic-gradient up to its percentage, with a white hole in the middle and the percentage in the center. Put a label beneath each ring.
 Pure CSS, no JavaScript and no charting library. MGuhlin navy #102a54 fill with silver #c8d2dc for a highlighted ring, light gray for the remainder.
-Responsive and safe for a WordPress Custom HTML block.
+Responsive. Confirm your destination allows the required HTML and CSS.
 
 Data (label, percentage):
 [PASTE LABEL AND PERCENTAGE PAIRS — e.g. "Training complete, 78"]`
@@ -760,7 +830,7 @@ Data (label, percentage):
   {
     tier: 'easy', id: 'waffle', name: 'Waffle Chart',
     desc: 'A ten-by-ten grid of squares where each square is one percent. Best for making a proportion feel concrete, like 64 in 100.',
-    best: 'Anywhere. One hundred styled squares, no script needed in production. Reliable in every host.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. A production chart can use static CSS grid cells. See the Hosting Guide.',
     sources: [['paste','Paste one or two percentages'],['open','Share of a whole, participation rate, "X in 100"']],
     demo: `<div class="waffle"></div>
       <div class="waffle-legend"><div><span class="sw" style="background:var(--navy)"></span> Adopted — 64%</div><div><span class="sw" style="background:var(--silver)"></span> Piloting — 18%</div><div><span class="sw" style="background:var(--border)"></span> Not yet — 18%</div></div>`,
@@ -772,7 +842,7 @@ Data (label, percentage):
     },
     prompt: `Build a single self-contained HTML file with a waffle chart.
 Render a 10 by 10 grid of 100 small squares. Fill the first squares to match each category's percentage using different colors, and leave the remainder gray. Add a legend with the categories and percentages.
-Pure CSS grid, no charting library. MGuhlin navy #102a54 and silver #c8d2dc. Safe for a WordPress Custom HTML block.
+Pure CSS grid, no charting library. MGuhlin navy #102a54 and silver #c8d2dc. For WordPress, confirm the required CSS and markup are allowed; otherwise use a permitted embed or link.
 
 Data (category, percentage — totalling 100):
 [PASTE CATEGORIES AND PERCENTAGES — e.g. "Adopted, 64" / "Piloting, 18"]`
@@ -780,7 +850,7 @@ Data (category, percentage — totalling 100):
   {
     tier: 'easy', id: 'leaderboard', name: 'Ranked Leaderboard',
     desc: 'A numbered list of items with an inline bar for each value. Best for a top-ten where both order and magnitude matter.',
-    best: 'Anywhere. Numbered rows with CSS bars, no script. Works in every host including Custom HTML blocks.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Ranked rows use CSS bars without a charting library. See the Hosting Guide.',
     sources: [['paste','Paste ranked label and value pairs'],['open','Most-used tools, top campuses, survey rankings']],
     demo: `<div class="rank-list">
       <div class="rank-row"><span class="rank-num">1</span><span class="b-label">ChatGPT</span><div class="bar-track"><div class="bar-fill" style="width:100%">1,240</div></div></div>
@@ -789,7 +859,7 @@ Data (category, percentage — totalling 100):
     </div>`,
     prompt: `Build a single self-contained HTML file with a ranked leaderboard.
 Each row has a rank number in a circle, a label, and a horizontal bar sized by value with the value shown inside. Sort highest to lowest and scale the bars against the top value.
-Pure CSS, no JavaScript. MGuhlin navy #102a54 bars, silver #c8d2dc rank badges. Safe for a WordPress Custom HTML block.
+Pure CSS, no JavaScript. MGuhlin navy #102a54 bars, silver #c8d2dc rank badges. For WordPress, confirm the required CSS and markup are allowed; otherwise use a permitted embed or link.
 
 Data (label, value):
 [PASTE LABEL AND VALUE PAIRS — they will be ranked by value]`
@@ -797,7 +867,7 @@ Data (label, value):
   {
     tier: 'easy', id: 'steps', name: 'Process Steps',
     desc: 'A horizontal row of numbered steps connected by a line, with some marked complete. Best for a rollout, workflow, or phase view.',
-    best: 'Anywhere. CSS layout with no script. Works in every host and wraps to a stack on mobile.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. CSS steps wrap to fit narrower screens. See the Hosting Guide.',
     sources: [['paste','Paste step labels in order'],['open','Adoption phases, approval workflow, onboarding stages']],
     demo: `<div class="steps">
       <div class="step done"><div class="s-num">1</div><div class="s-label">Explore</div><div class="s-desc">Awareness sessions</div></div>
@@ -807,7 +877,7 @@ Data (label, value):
     </div>`,
     prompt: `Build a single self-contained HTML file with a horizontal process-steps indicator.
 Each step is a numbered circle with a short label and caption, connected by a line. Completed steps use a filled accent color; upcoming steps are muted. It should wrap to a vertical stack on narrow screens.
-Pure CSS, no JavaScript. MGuhlin navy #102a54 for upcoming, silver #c8d2dc for completed. Safe for a WordPress Custom HTML block.
+Pure CSS, no JavaScript. MGuhlin navy #102a54 for upcoming, silver #c8d2dc for completed. For WordPress, confirm the required CSS and markup are allowed; otherwise use a permitted embed or link.
 
 Data (step label, caption, and whether it is complete):
 [PASTE STEPS IN ORDER — e.g. "Explore, Awareness sessions, done"]`
@@ -815,7 +885,7 @@ Data (step label, caption, and whether it is complete):
   {
     tier: 'easy', id: 'funnel', name: 'Funnel Chart',
     desc: 'Stacked bars that narrow at each stage. Best for showing drop-off through a pipeline or conversion path.',
-    best: 'Anywhere. Centered bars sized by CSS width, no script. Reliable in every host.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Stage widths use CSS without a charting library. See the Hosting Guide.',
     sources: [['paste','Paste stage labels and values'],['open','Registration to completion, application funnel, adoption stages']],
     demo: `<div class="funnel">
       <div class="f-row" style="width:100%">Invited — 1,000</div>
@@ -825,7 +895,7 @@ Data (step label, caption, and whether it is complete):
     </div>`,
     prompt: `Build a single self-contained HTML file with a funnel chart.
 Each stage is a centered bar whose width shrinks with its value, labeled with the stage name and count. The final stage uses a highlight color.
-Pure CSS widths, no JavaScript. MGuhlin navy #102a54 stages with a silver #c8d2dc final stage. Safe for a WordPress Custom HTML block.
+Pure CSS widths, no JavaScript. MGuhlin navy #102a54 stages with a silver #c8d2dc final stage. For WordPress, confirm the required CSS and markup are allowed; otherwise use a permitted embed or link.
 
 Data (stage label, value — in funnel order):
 [PASTE STAGES AND VALUES — e.g. "Invited, 1000" / "Registered, 720"]`
@@ -835,7 +905,7 @@ Data (stage label, value — in funnel order):
   {
     tier: 'medium', id: 'tabs', name: 'Tabs',
     desc: 'Switch between panels of content in the same space. Best for parallel views the reader toggles between.',
-    best: 'GitHub Pages and iframe embeds. A CSS-only checkbox version exists, but the readable version uses a little JavaScript, so iframe it into WordPress rather than pasting into a Custom HTML block.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste one block of content per tab'],['open','Group related metrics by category']],
     demo: `<div class="tabs-demo">
       <div class="tab-btns">
@@ -864,7 +934,7 @@ Data (one content block per tab):
   {
     tier: 'medium', id: 'filter', name: 'Searchable / Filterable List',
     desc: 'A live search box that filters a set of items as the reader types. Best for catalogs and long lists.',
-    best: 'GitHub Pages and iframe embeds. Needs vanilla JavaScript. Use an iframe for WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste a list of items'],['open','Course catalog, glossary, tool directory'],['link','Link a list-style article to make searchable']],
     demo: `<div class="filter-demo">
       <input type="search" aria-label="Filter sample tools" placeholder="Type to filter tools..." class="filterInput">
@@ -883,7 +953,7 @@ Data (one content block per tab):
     prompt: `Build a single self-contained HTML file with a searchable, filterable list.
 A text input filters the items live as the user types, using vanilla JavaScript only, no libraries.
 Render items as cards or chips. MGuhlin navy #102a54 and silver #c8d2dc styling.
-Note: uses JavaScript, so embed in WordPress via an iframe, not a Custom HTML block.
+Hosting: requires JavaScript. In WordPress, confirm script permissions or use an approved iframe or a direct link.
 
 Data (list of items, optionally with a category for each):
 [PASTE YOUR LIST — e.g. course titles, tool names, glossary terms]`
@@ -891,7 +961,7 @@ Data (list of items, optionally with a category for each):
   {
     tier: 'medium', id: 'timeline', name: 'Timeline',
     desc: 'A vertical sequence of dated events. Best for showing change or a rollout over time.',
-    best: 'CSS-only timelines work anywhere. Add scroll-reveal animation and it becomes Medium, so iframe it into WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste date and event pairs'],['link','Link a history or project-update article'],['open','Project milestones, adoption phases']],
     demo: `<div class="timeline">
       <div class="tl-item"><div class="tl-date">AUG 2025</div><div class="tl-text">Pilot launches on three campuses</div></div>
@@ -909,7 +979,7 @@ Data (date, event):
   {
     tier: 'medium', id: 'flashcards', name: 'Flashcard Deck',
     desc: 'A shuffleable deck the reader steps through one card at a time. Best for study sets and term review.',
-    best: 'GitHub Pages and iframe embeds. State tracking needs JavaScript. Avoid localStorage if the destination is a sandboxed iframe.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste term and definition pairs'],['open','Vocabulary, key concepts, quiz prep']],
     demo: `<div style="text-align:center">
       <div tabindex="0" role="button" class="flip" id="fcDemo" onclick="this.classList.toggle('flipped')" style="margin:0 auto">
@@ -931,8 +1001,8 @@ Data (date, event):
     },
     prompt: `Build a single self-contained HTML file with a flashcard deck.
 Show one card at a time with a term on the front and definition on the back, flipping on click. A Next button advances through the deck, with a Shuffle option.
-Use vanilla JavaScript only, no libraries, and no localStorage so it works inside sandboxed iframes.
-MGuhlin navy #102a54 fronts, silver #c8d2dc backs. Embed in WordPress via an iframe.
+Use vanilla JavaScript only, no libraries, and no localStorage so it avoids depending on persistent browser storage.
+MGuhlin navy #102a54 fronts, silver #c8d2dc backs. In WordPress, use a permitted iframe or share the published link; test the destination.
 
 Data (term, definition):
 [PASTE TERM AND DEFINITION PAIRS]`
@@ -940,7 +1010,7 @@ Data (term, definition):
   {
     tier: 'medium', id: 'toggleview', name: 'Toggle Data Views',
     desc: 'One dataset, switchable between table, cards, and bars. Best when different readers want different formats.',
-    best: 'GitHub Pages and iframe embeds. Re-rendering on toggle needs JavaScript. Iframe into WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste one dataset'],['open','Any table you want viewable three ways']],
     demo: `<div class="tabs-demo" data-toggle>
       <div class="tab-btns"><button class="tb active" data-t="0">Cards</button><button class="tb" data-t="1">Bars</button></div>
@@ -958,7 +1028,7 @@ Data (term, definition):
     },
     prompt: `Build a single self-contained HTML file that shows one dataset in switchable views.
 A toggle lets the reader flip the same data between a table, a card grid, and CSS bars, re-rendered from one data array in vanilla JavaScript, no libraries.
-MGuhlin navy #102a54 and silver #c8d2dc styling. Embed in WordPress via an iframe.
+MGuhlin navy #102a54 and silver #c8d2dc styling. In WordPress, use a permitted iframe or share the published link; test the destination.
 
 Data (label, value pairs from one dataset):
 [PASTE YOUR DATASET]`
@@ -967,7 +1037,7 @@ Data (label, value pairs from one dataset):
   {
     tier: 'medium', id: 'carousel', name: 'Carousel / Slideshow',
     desc: 'A single-frame slideshow the reader steps through with arrows or dots. Best for rotating highlights, quotes, or one metric at a time.',
-    best: 'GitHub Pages and iframe embeds. Slide switching needs vanilla JavaScript, so iframe it into WordPress rather than a Custom HTML block.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste one slide of content per item'],['open','Featured stats, testimonials, weekly highlights']],
     demo: `<div class="carousel">
       <div class="carousel-track">
@@ -991,7 +1061,7 @@ Data (label, value pairs from one dataset):
     prompt: `Build a single self-contained HTML file with a carousel or slideshow.
 Show one slide at a time inside a fixed frame. Previous and next arrows and a row of clickable dots move between slides by translating a flex track. Optional auto-advance on a timer that pauses on hover.
 Use vanilla JavaScript only, no libraries. MGuhlin navy #102a54 controls, silver #c8d2dc active dot.
-Note: this uses JavaScript, so embed it in WordPress via an iframe, not a Custom HTML block.
+Hosting: requires JavaScript. In WordPress, confirm script permissions or use an approved iframe or a direct link.
 
 Data (one slide of content per item):
 [PASTE SLIDE CONTENT — e.g. a number and caption, or a short quote, per slide]`
@@ -999,7 +1069,7 @@ Data (one slide of content per item):
   {
     tier: 'medium', id: 'sortable', name: 'Sortable Table',
     desc: 'A table whose columns sort when the reader clicks a header. Best when readers want to reorder data by different measures.',
-    best: 'GitHub Pages and iframe embeds. Sorting needs vanilla JavaScript. Use an iframe for WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste a table of rows and columns'],['open','Rankings, budgets, tool comparisons with numbers']],
     demo: `<table class="sortable-table">
       <thead><tr><th data-type="text">Tool <span class="sarr">⇅</span></th><th data-type="num">Users <span class="sarr">⇅</span></th><th data-type="num">Cost <span class="sarr">⇅</span></th></tr></thead>
@@ -1034,7 +1104,7 @@ Data (one slide of content per item):
     prompt: `Build a single self-contained HTML file with a sortable table.
 Clicking a column header sorts the rows by that column, toggling ascending and descending, with an arrow showing the active sort. Support both text and numeric columns.
 Use vanilla JavaScript only, no libraries. MGuhlin navy #102a54 header, silver #c8d2dc active-sort arrow, striped rows.
-Note: uses JavaScript, so embed in WordPress via an iframe, not a Custom HTML block.
+Hosting: requires JavaScript. In WordPress, confirm script permissions or use an approved iframe or a direct link.
 
 Data (columns then rows, marking which columns are numeric):
 [PASTE YOUR TABLE — e.g. columns "Tool, Users, Cost" then one row per item]`
@@ -1042,7 +1112,7 @@ Data (columns then rows, marking which columns are numeric):
   {
     tier: 'medium', id: 'countup', name: 'Animated Count-Up Stats',
     desc: 'KPI numbers that animate from zero to their value on load. Best for a headline that should draw the eye the moment the page opens.',
-    best: 'GitHub Pages and iframe embeds. The animation needs vanilla JavaScript. Iframe it into WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Paste metric, value, and label'],['open','Impact numbers, annual report highlights']],
     demo: `<div class="kpi-grid">
       <div class="kpi"><div class="k-num" data-count="1248">0</div><div class="k-label">Educators trained</div></div>
@@ -1064,7 +1134,7 @@ Data (columns then rows, marking which columns are numeric):
     prompt: `Build a single self-contained HTML file with animated count-up stat cards.
 Each card shows a large number that animates from zero up to its final value when the page loads, using requestAnimationFrame with an ease. Support an optional suffix like a percent sign.
 Use vanilla JavaScript only, no libraries. MGuhlin navy #102a54 numbers, silver #c8d2dc accents.
-Note: uses JavaScript, so embed in WordPress via an iframe, not a Custom HTML block.
+Hosting: requires JavaScript. In WordPress, confirm script permissions or use an approved iframe or a direct link.
 
 Data (label, final value, optional suffix):
 [PASTE YOUR STATS — e.g. "Educators trained, 1248" / "Satisfaction, 94, %"]`
@@ -1072,7 +1142,7 @@ Data (label, final value, optional suffix):
   {
     tier: 'medium', id: 'beforeafter', name: 'Before / After Slider',
     desc: 'Two states with a draggable divider that wipes between them. Best for comparing a before and after, or two versions of a visual.',
-    best: 'GitHub Pages and iframe embeds. The drag needs vanilla JavaScript. Iframe it into WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Provide two images or two states'],['open','Before and after redesigns, growth over time']],
     demo: `<div class="ba">
       <div class="ba-layer ba-before">Before</div>
@@ -1090,7 +1160,7 @@ Data (label, final value, optional suffix):
     prompt: `Build a single self-contained HTML file with a before-and-after comparison slider.
 Stack two layers (two images or two states) and let a draggable vertical divider wipe between them by adjusting a clip-path. A range input drives the reveal so it works with mouse, touch, and keyboard.
 Use vanilla JavaScript only, no libraries. MGuhlin navy #102a54 for the before layer, silver #c8d2dc for the after, white divider.
-Note: uses JavaScript, so embed in WordPress via an iframe, not a Custom HTML block.
+Hosting: requires JavaScript. In WordPress, confirm script permissions or use an approved iframe or a direct link.
 
 Data (the two states or images to compare):
 [DESCRIBE OR ATTACH the before and after — e.g. two screenshots, or two data states]`
@@ -1098,7 +1168,7 @@ Data (the two states or images to compare):
   {
     tier: 'medium', id: 'whatif', name: 'What-If Slider Calculator',
     desc: 'Sliders the reader moves to see a live-updating result. Best for letting people explore a scenario instead of reading a fixed number.',
-    best: 'GitHub Pages and iframe embeds. The live calculation needs vanilla JavaScript. Iframe it into WordPress.',
+    best: 'Static hosting such as GitHub Pages, Netlify, or Cloudflare. This demo uses JavaScript; check script, storage, and iframe permissions when embedding. See the Hosting Guide.',
     sources: [['paste','Give the inputs and the formula'],['open','Cost estimators, staffing models, budget what-ifs']],
     demo: `<div class="whatif">
       <div class="wi-field"><label>Students <span class="wi-a">500</span></label><input type="range" class="wiA" aria-label="Students" min="100" max="2000" step="50" value="500"></div>
@@ -1114,7 +1184,7 @@ Data (the two states or images to compare):
     prompt: `Build a single self-contained HTML file with a what-if slider calculator.
 Two or three range sliders feed a simple formula and a headline result updates live as the reader drags. Show each slider's current value beside its label.
 Use vanilla JavaScript only, no libraries. MGuhlin navy #102a54 result panel with a silver #c8d2dc number.
-Note: uses JavaScript, so embed in WordPress via an iframe, not a Custom HTML block.
+Hosting: requires JavaScript. In WordPress, confirm script permissions or use an approved iframe or a direct link.
 
 Data (input names, ranges, and the formula):
 [DESCRIBE THE INPUTS AND FORMULA — e.g. "students 100 to 2000, cost per seat 2 to 40, result = students × cost"]`
@@ -1124,7 +1194,7 @@ Data (input names, ranges, and the formula):
   {
     tier: 'charts', id: 'kpi', name: 'KPI Cards',
     desc: 'Big single-number callouts with a label and a trend arrow. The clearest signal of whether something is on track.',
-    best: 'Anywhere when static. Pure CSS. Add an animated count-up and it becomes Medium, so iframe that version into WordPress.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Static cards need CSS; animated versions need JavaScript. See the Hosting Guide.',
     sources: [['paste','Paste metric, value, and trend'],['open','Dashboard headline numbers, board reports']],
     demo: `<div class="kpi-grid">
       <div class="kpi"><div class="k-num">1,248</div><div class="k-label">Educators trained</div><div class="k-trend up">▲ 18% vs last year</div></div>
@@ -1142,7 +1212,7 @@ Data (metric label, value, trend):
   {
     tier: 'charts', id: 'cssbar', name: 'CSS Bar Chart',
     desc: 'A grouped bar chart built from div heights or widths. Self-contained, no library, survives strict hosts.',
-    best: 'Anywhere. Pure CSS and a little optional JavaScript to scale values. The safe alternative to a charting library.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Static CSS bars need no charting library. See the Hosting Guide.',
     sources: [['paste','Paste category and value pairs'],['link','Link a data article to chart'],['open','Public datasets like data.gov or Census QuickFacts']],
     demo: `<div style="display:flex;align-items:flex-end;gap:18px;height:140px;padding:10px 4px;border-bottom:2px solid var(--border)">
       <div style="text-align:center;flex:1"><div style="background:var(--navy);height:60px;border-radius:6px 6px 0 0"></div><div style="font-size:0.72rem;margin-top:6px;color:var(--text-muted)">2023</div></div>
@@ -1151,7 +1221,7 @@ Data (metric label, value, trend):
     </div>`,
     prompt: `Build a single self-contained HTML file with a bar chart made from CSS only, no charting library.
 Bars are div elements scaled by height as a percentage of the maximum value, with category labels beneath and value labels on top. Optional vanilla JavaScript to compute the scaling.
-MGuhlin navy #102a54 bars with a silver #c8d2dc highlight on the latest or largest. Works in any host because there is no external script.
+MGuhlin navy #102a54 bars with a silver #c8d2dc highlight on the latest or largest. Requires CSS support but no external script. Test the published destination.
 
 Data (category, value):
 [PASTE CATEGORY AND VALUE PAIRS, or: "Chart the figures in this article: PASTE URL"]`
@@ -1159,7 +1229,7 @@ Data (category, value):
   {
     tier: 'charts', id: 'donut', name: 'CSS Donut / Pie',
     desc: 'A proportional circle built with conic-gradient. Shows parts of a whole without any library.',
-    best: 'Anywhere. The conic-gradient is pure CSS. A genuinely self-contained pie chart.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Conic gradients need CSS support. See the Hosting Guide.',
     sources: [['paste','Paste segment labels and percentages'],['open','Budget breakdown, response distribution']],
     demo: `<div class="donut-wrap"><div class="donut"></div>
       <div class="donut-legend">
@@ -1171,7 +1241,7 @@ Data (category, value):
     prompt: `Build a single self-contained HTML file with a donut chart using CSS conic-gradient, no library.
 Each segment is a slice of the conic-gradient sized by its percentage, with a matching legend beside it and a white hole in the center.
 MGuhlin palette: navy #102a54, silver #c8d2dc, teal #0e6b8a, pale navy #d8e3ee for additional slices.
-Fully self-contained, safe for any host including a WordPress Custom HTML block.
+Self-contained. Confirm that your host permits the required CSS and markup.
 
 Data (segment label, percentage — should total 100):
 [PASTE SEGMENT LABELS AND PERCENTAGES]`
@@ -1179,13 +1249,13 @@ Data (segment label, percentage — should total 100):
   {
     tier: 'charts', id: 'gauge', name: 'Gauge / Dial',
     desc: 'A half-circle dial pointing at a value against a colored range. Best for a single score versus a target.',
-    best: 'Anywhere when built with conic-gradient and CSS. SVG versions also stay self-contained. No library needed.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. CSS or inline SVG can keep this self-contained. See the Hosting Guide.',
     sources: [['paste','Paste the score and its range'],['open','Satisfaction score, readiness index, goal progress']],
     demo: `<div class="gauge"><div class="gauge-bg"></div><div class="gauge-center"></div><div class="gauge-val">78</div></div>
       <p style="text-align:center;font-size:0.78rem;color:var(--text-muted);margin-top:6px">Readiness score out of 100</p>`,
     prompt: `Build a single self-contained HTML file with a gauge or dial.
 A half-circle shows colored zones (green, silver, red) with the current value displayed in the center. Build it with CSS conic-gradient or inline SVG, no charting library.
-MGuhlin navy, steel, and silver accents. Self-contained and safe for any host.
+MGuhlin navy, steel, and silver accents. Self-contained; test your destination’s CSS support.
 
 Data (current value, scale, and zone thresholds):
 [PASTE THE VALUE — e.g. "Score 78 out of 100, green above 70, silver 50 to 70, red below 50"]`
@@ -1193,7 +1263,7 @@ Data (current value, scale, and zone thresholds):
   {
     tier: 'charts', id: 'stackedbar', name: '100% Stacked Bar',
     desc: 'A single horizontal bar split into proportional segments. Best for showing the composition of a whole in one line.',
-    best: 'Anywhere. Flexbox segments sized by CSS, no library. Reliable in every host.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. CSS flexbox segments need no external library. See the Hosting Guide.',
     sources: [['paste','Paste segment labels and percentages'],['open','Budget split, response breakdown, time allocation']],
     demo: `<div class="stacked">
       <div class="seg" style="width:45%;background:var(--navy)">45%</div>
@@ -1204,7 +1274,7 @@ Data (current value, scale, and zone thresholds):
     <div class="stacked-legend"><div><span class="sw" style="background:var(--navy)"></span> Instruction</div><div><span class="sw" style="background:var(--navy-mid)"></span> Assessment</div><div><span class="sw" style="background:var(--silver)"></span> Planning</div><div><span class="sw" style="background:var(--pale-navy)"></span> Other</div></div>`,
     prompt: `Build a single self-contained HTML file with a 100% stacked bar.
 One horizontal bar is split into segments sized by each category's share of the whole, with the percentage inside each segment and a legend beneath.
-Pure CSS flexbox widths, no JavaScript. MGuhlin navy #102a54, navy-mid, silver #c8d2dc, and pale navy for segments. Safe for a WordPress Custom HTML block.
+Pure CSS flexbox widths, no JavaScript. MGuhlin navy #102a54, navy-mid, silver #c8d2dc, and pale navy for segments. For WordPress, confirm the required CSS and markup are allowed; otherwise use a permitted embed or link.
 
 Data (segment label, percentage — totalling 100):
 [PASTE SEGMENT LABELS AND PERCENTAGES]`
@@ -1212,7 +1282,7 @@ Data (segment label, percentage — totalling 100):
   {
     tier: 'charts', id: 'heatmap', name: 'Heatmap Grid',
     desc: 'A grid of cells shaded by intensity, like a contribution calendar. Best for showing activity across days or a matrix of values.',
-    best: 'Anywhere. Colored cells with no script needed in production. Reliable in every host.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Static colored cells need no external library. See the Hosting Guide.',
     sources: [['paste','Paste a matrix or a date and count list'],['open','Attendance, activity by day, usage by hour']],
     demo: `<div class="heatmap"></div>
       <div class="heat-scale">Less <span class="hs-cell" style="background:var(--border)"></span><span class="hs-cell" style="background:rgba(16,42,84,0.3)"></span><span class="hs-cell" style="background:rgba(16,42,84,0.55)"></span><span class="hs-cell" style="background:rgba(16,42,84,0.8)"></span><span class="hs-cell" style="background:#102a54"></span> More</div>`,
@@ -1224,7 +1294,7 @@ Data (segment label, percentage — totalling 100):
     },
     prompt: `Build a single self-contained HTML file with a heatmap grid.
 Lay out cells in a grid (for example seven rows for days of the week, one column per week) and shade each cell by its value using steps of a single color. Add a low-to-high scale legend.
-Pure CSS grid with the colors set from your data, no charting library. MGuhlin navy #102a54 intensity steps. Safe for a WordPress Custom HTML block.
+Pure CSS grid with the colors set from your data, no charting library. MGuhlin navy #102a54 intensity steps. For WordPress, confirm the required CSS and markup are allowed; otherwise use a permitted embed or link.
 
 Data (a date and count list, or a labeled matrix of values):
 [PASTE YOUR VALUES — e.g. "2025-08-01, 3" per day, or a rows-by-columns matrix]`
@@ -1232,7 +1302,7 @@ Data (a date and count list, or a labeled matrix of values):
   {
     tier: 'charts', id: 'svgline', name: 'SVG Line Chart',
     desc: 'A line chart drawn as an inline SVG polyline. Best for a trend over time without pulling in a charting library.',
-    best: 'Anywhere. Inline SVG is part of the HTML, so nothing is stripped. The self-contained answer to a trend line.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Confirm inline SVG is allowed. See the Hosting Guide.',
     sources: [['paste','Paste x labels and a series of values'],['link','Link a data article to chart'],['open','Enrollment over years, monthly usage, budget trend']],
     demo: `<svg class="svg-chart" viewBox="0 0 320 160" role="img" aria-label="Line chart">
       <line x1="30" y1="10" x2="30" y2="130" stroke="#c8d2dc"/><line x1="30" y1="130" x2="310" y2="130" stroke="#c8d2dc"/>
@@ -1242,7 +1312,7 @@ Data (a date and count list, or a labeled matrix of values):
     </svg>`,
     prompt: `Build a single self-contained HTML file with a line chart drawn as inline SVG, no charting library.
 Plot the series as an SVG polyline with a light axis, circle markers at each point, and x labels beneath. Compute the point coordinates by scaling values to the SVG viewBox.
-MGuhlin navy #102a54 line, silver #c8d2dc markers. Because it is inline SVG it works in any host including a WordPress Custom HTML block.
+MGuhlin navy #102a54 line, silver #c8d2dc markers. Uses inline SVG; confirm your destination permits SVG markup.
 
 Data (x label, value):
 [PASTE X LABELS AND VALUES — e.g. "2020, 320" / "2021, 410", or point at an article]`
@@ -1250,7 +1320,7 @@ Data (x label, value):
   {
     tier: 'charts', id: 'svgarea', name: 'SVG Area Chart',
     desc: 'A filled line chart with a soft gradient beneath the curve. Best for emphasizing volume or cumulative growth in a trend.',
-    best: 'Anywhere. Inline SVG with a gradient fill, no library. Self-contained and safe for strict hosts.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Confirm inline SVG and gradients are allowed. See the Hosting Guide.',
     sources: [['paste','Paste x labels and values'],['open','Cumulative signups, usage volume, growth over time']],
     demo: `<svg class="svg-chart" viewBox="0 0 320 160" role="img" aria-label="Area chart">
       <defs><linearGradient id="ddpArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#102a54" stop-opacity="0.45"/><stop offset="100%" stop-color="#102a54" stop-opacity="0.03"/></linearGradient></defs>
@@ -1260,7 +1330,7 @@ Data (x label, value):
     </svg>`,
     prompt: `Build a single self-contained HTML file with an area chart drawn as inline SVG, no charting library.
 Draw the trend as an SVG path, close it to the baseline, and fill it with a vertical gradient. Overlay a solid line on top and add x labels.
-MGuhlin navy #102a54 line and gradient. Inline SVG works in any host including a WordPress Custom HTML block.
+MGuhlin navy #102a54 line and gradient. Uses inline SVG; confirm your destination permits SVG markup.
 
 Data (x label, value):
 [PASTE X LABELS AND VALUES]`
@@ -1268,14 +1338,14 @@ Data (x label, value):
   {
     tier: 'charts', id: 'sparkline', name: 'Sparklines',
     desc: 'Tiny inline trend lines beside a label and current value. Best for showing many small trends compactly, like a watchlist.',
-    best: 'Anywhere. Each sparkline is a small inline SVG, no library. Great inside tables and lists.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Confirm inline SVG is allowed. See the Hosting Guide.',
     sources: [['paste','Paste a short series of values per row'],['open','Metric trends, per-campus movement, weekly counts']],
     demo: `<div class="spark-row"><span class="sp-label">ChatGPT</span><svg viewBox="0 0 100 30" preserveAspectRatio="none" height="26"><polyline fill="none" stroke="#102a54" stroke-width="2" points="0,22 20,18 40,20 60,10 80,8 100,4"/></svg><span class="sp-val">▲ 82%</span></div>
       <div class="spark-row"><span class="sp-label">Gemini</span><svg viewBox="0 0 100 30" preserveAspectRatio="none" height="26"><polyline fill="none" stroke="#102a54" stroke-width="2" points="0,10 20,14 40,12 60,18 80,16 100,20"/></svg><span class="sp-val down">▼ 61%</span></div>
       <div class="spark-row"><span class="sp-label">NotebookLM</span><svg viewBox="0 0 100 30" preserveAspectRatio="none" height="26"><polyline fill="none" stroke="#102a54" stroke-width="2" points="0,20 20,16 40,17 60,12 80,14 100,9"/></svg><span class="sp-val">▲ 47%</span></div>`,
     prompt: `Build a single self-contained HTML file with sparklines.
 Each row has a label, a small inline SVG polyline showing a short trend, and the current value with an up or down marker. Scale each series to the tiny SVG viewBox.
-No charting library. MGuhlin navy #102a54 lines, red for a downward value. Inline SVG works in any host.
+No charting library. MGuhlin navy #102a54 lines, red for a downward value. Confirm your destination permits inline SVG.
 
 Data (label, series of values):
 [PASTE ONE ROW PER LABEL WITH ITS SERIES — e.g. "ChatGPT: 40,52,48,70,74,82"]`
@@ -1283,7 +1353,7 @@ Data (label, series of values):
   {
     tier: 'charts', id: 'radar', name: 'Radar / Spider Chart',
     desc: 'A polygon plotted on radial axes. Best for comparing one or two items across several dimensions, like a skills profile.',
-    best: 'Anywhere. Drawn as inline SVG, no library. Self-contained and safe for strict hosts.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Confirm inline SVG is allowed. See the Hosting Guide.',
     sources: [['paste','Paste dimension names and scores'],['open','Skills self-assessment, readiness across domains']],
     demo: `<svg class="svg-chart" viewBox="0 0 200 195" role="img" aria-label="Radar chart" style="max-width:260px">
       <g fill="none" stroke="#c8d2dc"><polygon points="100,25 169,65 169,135 100,175 31,135 31,65"/><polygon points="100,55 135,75 135,125 100,145 65,125 65,75"/></g>
@@ -1293,7 +1363,7 @@ Data (label, series of values):
     </svg>`,
     prompt: `Build a single self-contained HTML file with a radar or spider chart drawn as inline SVG, no library.
 Draw evenly spaced axes for each dimension, faint gridline polygons, then plot the data as a filled polygon by converting each score to a point along its axis. Label each axis.
-MGuhlin navy #102a54 shape with a translucent fill. Inline SVG works in any host including a WordPress Custom HTML block.
+MGuhlin navy #102a54 shape with a translucent fill. Uses inline SVG; confirm your destination permits SVG markup.
 
 Data (dimension name, score, and the scale maximum):
 [PASTE DIMENSIONS AND SCORES — e.g. "Vision 4, Instruct 3, Build 5 (out of 5)"]`
@@ -1301,7 +1371,7 @@ Data (dimension name, score, and the scale maximum):
   {
     tier: 'charts', id: 'scatter', name: 'Scatter Plot',
     desc: 'Points placed by two values to show correlation or spread. Best for revealing a relationship between two measures.',
-    best: 'Anywhere. Inline SVG circles on two axes, no library. Self-contained and safe for strict hosts.',
+    best: 'Static hosting or a destination that permits the required HTML and CSS. Confirm inline SVG is allowed. See the Hosting Guide.',
     sources: [['paste','Paste x and y pairs'],['open','Spend vs outcome, usage vs satisfaction']],
     demo: `<svg class="svg-chart" viewBox="0 0 320 170" role="img" aria-label="Scatter plot">
       <line x1="34" y1="12" x2="34" y2="140" stroke="#c8d2dc"/><line x1="34" y1="140" x2="310" y2="140" stroke="#c8d2dc"/>
@@ -1310,23 +1380,97 @@ Data (dimension name, score, and the scale maximum):
     </svg>`,
     prompt: `Build a single self-contained HTML file with a scatter plot drawn as inline SVG, no library.
 Draw an x and y axis, then place a circle for each data pair by scaling its x and y to the plot area. Optionally size or color points by a third value.
-MGuhlin navy #102a54 points. Inline SVG works in any host including a WordPress Custom HTML block.
+MGuhlin navy #102a54 points. Uses inline SVG; confirm your destination permits SVG markup.
 
 Data (x value, y value, optional label):
 [PASTE X AND Y PAIRS — e.g. "1200, 78" / "1600, 84"]`
   },
   {
+    tier: 'charts', id: 'bullet', name: 'Bullet Chart / Target vs Actual',
+    desc: 'Compare an actual result with its target using a compact bar and a target marker. Useful for progress, service levels, and dashboard goals.',
+    best: 'Self-contained CSS on a static host such as GitHub Pages, Netlify, or Cloudflare. Check CSS permissions when embedding in another platform.',
+    sources: [['paste','Provide each measure, actual, target, units, and scale'],['open','Goal tracking, service targets, program completion']],
+    demo: `<div class="bullet-demo">
+      <p class="demo-note">Fictional completion rates · scale 0–100%. Filled bar = actual; vertical line = target.</p>
+      <div class="bullet-item"><div class="chart-row-label"><strong>Onboarding</strong><span>Actual 72% · Target 80%</span></div><div class="bullet-track" aria-hidden="true"><i style="width:72%"></i><b style="left:80%"></b></div></div>
+      <div class="bullet-item"><div class="chart-row-label"><strong>Training</strong><span>Actual 88% · Target 90%</span></div><div class="bullet-track" aria-hidden="true"><i style="width:88%"></i><b style="left:90%"></b></div></div>
+      <div class="chart-axis" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+      <p class="demo-note">The pale background is a reference track, not an additional data series. Add labeled performance bands only when your evidence defines them. <a href="https://support.dataclaritycorp.com/hc/en-us/articles/4408969822100-Bullet-chart">About bullet charts ↗</a></p>
+    </div>`,
+    prompt: `Build a self-contained HTML bullet chart comparing actual values with targets.
+Use one horizontal bar per measure and a contrasting vertical marker for its target. State units, label both values, and show a shared zero-based scale. Explain whether higher or lower is favorable. Only add qualitative background bands if thresholds are supplied; never invent them.
+Use semantic labels and a text equivalent for every value. Make the chart readable on a phone and with a keyboard. Use MGuhlin navy #102a54, steel #6f8faf, and silver #c8d2dc. CSS only, no libraries.
+
+Data (measure, actual, target, units, scale, optional thresholds):
+[PASTE YOUR DATA AND SOURCE]`
+  },
+  {
+    tier: 'charts', id: 'dumbbell', name: 'Dumbbell Plot / Paired Values',
+    desc: 'Join two values with a line to show the gap for each criterion. Compare two vendors on the same numeric rubric, or compare baseline with follow-up.',
+    best: 'Self-contained CSS or SVG on a static host. Use a consistent scale for all rows and provide the underlying values as readable text.',
+    sources: [['paste','Provide each criterion and two comparable numeric values'],['open','Vendor A vs B, before vs after, two survey groups']],
+    demo: `<div class="pair-demo">
+      <p class="demo-note">Fictional vendor scores · common 0–100 rubric. Filled dot = A; outlined dot = B.</p>
+      <div class="pair-row"><div class="chart-row-label"><strong>Service fit</strong><span>A: 72 · B: 86</span></div><div class="pair-track" aria-hidden="true"><i style="left:72%;width:14%"></i><b class="pair-a" style="left:72%"></b><b class="pair-b" style="left:86%"></b></div></div>
+      <div class="pair-row"><div class="chart-row-label"><strong>Integration</strong><span>A: 64 · B: 78</span></div><div class="pair-track" aria-hidden="true"><i style="left:64%;width:14%"></i><b class="pair-a" style="left:64%"></b><b class="pair-b" style="left:78%"></b></div></div>
+      <div class="pair-row"><div class="chart-row-label"><strong>Support</strong><span>A: 90 · B: 82</span></div><div class="pair-track" aria-hidden="true"><i style="left:82%;width:8%"></i><b class="pair-a" style="left:90%"></b><b class="pair-b" style="left:82%"></b></div></div>
+      <div class="chart-axis" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
+      <p class="demo-note">Use separate charts for incompatible units. A gap on this chart is not a weighted overall ranking. <a href="https://design.visa.com/data-visualization/charts/dumbbell-plot/">About dumbbell plots ↗</a></p>
+    </div>`,
+    prompt: `Build one self-contained HTML dumbbell plot for two comparable series.
+For every criterion, show two labeled endpoints joined by a line. Use one numeric axis for all rows, a clear legend, and distinct marker shapes or outlines so the series remain distinguishable without color. Include the exact values in accessible text or a data table. Do not combine incompatible units on one axis or imply that a difference proves causation.
+Use responsive CSS or inline SVG only; no chart library. Use MGuhlin navy #102a54, steel #6f8faf, and silver #c8d2dc. Test narrow screens and label placement.
+
+Data (criterion, series A value, series B value, units, scale and source):
+[PASTE YOUR PAIRED VALUES]`
+  },
+  {
+    tier: 'charts', id: 'diverging', name: 'Diverging Bars / Survey Responses',
+    desc: 'Place opposing responses on either side of a shared center line. Useful for agreement surveys, sentiment, and positive versus negative responses.',
+    best: 'Self-contained CSS on static hosting. Define the response categories and denominator; keep neutral and missing responses explicit.',
+    sources: [['paste','Provide counts or percentages by ordered response category'],['open','Likert agreement surveys, feedback, sentiment summaries']],
+    demo: `<p class="demo-note">Fictional survey · 100 responses per statement. Neutral responses are listed separately.</p>
+      <div class="survey-legend"><span><i class="strong-negative"></i>Strongly disagree</span><span><i class="negative"></i>Disagree</span><span><i class="positive"></i>Agree</span><span><i class="strong-positive"></i>Strongly agree</span></div>
+      <div class="survey-row"><strong>The tool is easy to use</strong><div class="diverge" aria-hidden="true"><div class="diverge-left"><i class="strong-negative" style="width:15%"></i><i class="negative" style="width:20%"></i></div><div class="diverge-right"><i class="positive" style="width:30%"></i><i class="strong-positive" style="width:25%"></i></div></div><p>Strongly disagree 15% · Disagree 20% · Neutral 10% · Agree 30% · Strongly agree 25%</p></div>
+      <div class="survey-row"><strong>Support meets our needs</strong><div class="diverge" aria-hidden="true"><div class="diverge-left"><i class="strong-negative" style="width:5%"></i><i class="negative" style="width:10%"></i></div><div class="diverge-right"><i class="positive" style="width:40%"></i><i class="strong-positive" style="width:35%"></i></div></div><p>Strongly disagree 5% · Disagree 10% · Neutral 10% · Agree 40% · Strongly agree 35%</p></div>
+      <div class="chart-axis" aria-hidden="true"><span>100% disagree</span><span>0</span><span>100% agree</span></div>
+      <p class="demo-note">Each half-axis runs from 0 to 100%; bar lengths use the full response denominator. For direct comparison of individual category shares, consider a <a href="#pat-stackedbar">100% stacked bar</a>. <a href="https://www.datawrapper.de/blog/divergingbars">Read about the trade-offs ↗</a></p>`,
+    prompt: `Build a self-contained diverging bar chart for ordered survey responses.
+Put negative categories to the left and positive categories to the right of a common zero line. Use the same scale for every row. Show neutral responses in a separate labeled column or text rather than silently dropping or splitting them. Identify the denominator and missing responses, and verify percentages sum correctly.
+Label the categories, include exact counts or percentages as text, and do not rely only on color. Use responsive CSS, MGuhlin navy #102a54 and blue #2f5f8f for one side, and clearly distinct warm shades for the other. No libraries or JavaScript needed.
+
+Data (statement, response categories in order, counts or percentages, sample size, missing responses):
+[PASTE YOUR SURVEY DATA AND SOURCE]`
+  },
+  {
+    tier: 'charts', id: 'smallmultiples', name: 'Small Multiples / Repeated Charts',
+    desc: 'Repeat the same chart for several groups using identical axes. Compare trends without overlapping many lines in one plot.',
+    best: 'Self-contained inline SVG in a responsive CSS grid. Keep scales, time intervals, and units identical across panels.',
+    sources: [['paste','Provide the same time points for each group'],['open','School trends, departments, regional series, vendor service history']],
+    demo: `<p class="demo-note">Fictional completion rates · Q1–Q4 · every panel uses 0–100%.</p>
+      <div class="multiples-grid">${[
+        ['Group A',[40,55,60,80]],['Group B',[75,70,65,60]],['Group C',[30,45,50,65]]
+      ].map(([name,values])=>`<figure class="multiple-panel"><figcaption>${name}</figcaption><svg viewBox="0 0 260 160" role="img" aria-label="${name}: quarterly completion rates ${values.join(', ')} percent"><path d="M36 12V132H246M36 72H246M36 12H246" fill="none" stroke="#c8d2dc"/><g fill="#4f6072" font-size="12"><text x="2" y="16">100</text><text x="11" y="76">50</text><text x="18" y="136">0</text><text x="28" y="153">Q1</text><text x="98" y="153">Q2</text><text x="168" y="153">Q3</text><text x="232" y="153">Q4</text></g><polyline points="${values.map((v,i)=>(36+i*70)+','+(132-v*1.2)).join(' ')}" fill="none" stroke="#102a54" stroke-width="3"/>${values.map((v,i)=>`<circle cx="${36+i*70}" cy="${132-v*1.2}" r="4" fill="#2f5f8f"/>`).join('')}</svg><p>Q1 ${values[0]}% · Q2 ${values[1]}% · Q3 ${values[2]}% · Q4 ${values[3]}%</p></figure>`).join('')}</div>
+      <p class="demo-note">Shared axes make panel-to-panel comparisons meaningful. Keep the source values visible. <a href="https://datavizidealab.ucdavis.edu/comparisons">Comparison chart guide ↗</a></p>`,
+    prompt: `Build one self-contained HTML page showing small multiples: one compact line chart per group in a responsive grid.
+Use identical axis domains, units, time points, and panel sizes. Label every panel and both axes. Include a shared legend if needed and exact values in accessible text or a table. Represent missing observations as gaps; do not invent them or use separate automatic scales that exaggerate differences.
+Use inline SVG and CSS only, no external charting library. Use MGuhlin navy #102a54, steel #6f8faf, and silver #c8d2dc. Stack panels on narrow screens while keeping labels readable.
+
+Data (group, time point, value, units, shared scale, missing values and source):
+[PASTE YOUR GROUPED TIME SERIES]`
+  },
+  {
     tier: 'charts', id: 'library', name: 'Library Chart (Chart.js / D3)',
     desc: 'Rich interactive charts with tooltips, legends, and animation. The most capable option and the least portable.',
-    best: 'GitHub Pages and iframe embeds only. The external script is blocked in WordPress Custom HTML blocks and may be sandboxed in Google Sites. Host it yourself and iframe it in.',
+    best: 'Static hosting can serve the page and external library. Check CDN access and embed permissions; sealed sandboxes such as Noodlet may block network dependencies.',
     sources: [['paste','Paste a full dataset'],['link','Link a data-rich article or CSV'],['open','data.gov, World Bank Open Data, public CSVs']],
     demo: `<div style="background:var(--off-white);border:1px solid var(--border);border-radius:10px;padding:20px;text-align:center;color:var(--text-muted);font-size:0.86rem">
       <div style="font-size:1.6rem;margin-bottom:8px">📊</div>
-      Library charts render from an external script (Chart.js, D3) loaded by CDN.<br>They are powerful but get stripped or sandboxed by strict hosts, so preview them on GitHub Pages.</div>`,
+      This is a library-chart placeholder, not a rendered chart.<br>Chart.js or D3 adds an external script. Static hosts can serve the page, but sealed sandboxes or content filters may block the library. Test the destination.</div>`,
     prompt: `Build a single self-contained HTML file with an interactive chart using Chart.js loaded from a CDN.
 Include the Chart.js script tag, a canvas element, and the config inline. Use a [bar / line / radar / pie] chart with tooltips and a legend.
 MGuhlin navy #102a54 and silver #c8d2dc dataset colors.
-IMPORTANT: this loads an external script, so it will NOT work in a WordPress Custom HTML block. Host the file on GitHub Pages and embed it in WordPress or Google Sites with an iframe.
+Hosting: this loads an external script. Confirm network access and script permissions; a sealed sandbox may block the CDN. Use an appropriate static host, then share the link or embed it where permitted.
 
 Data (full dataset with labels and one or more series):
 [PASTE YOUR DATASET, or: "Chart the data in this article/CSV: PASTE URL"]`
@@ -1377,6 +1521,57 @@ function oneLiner(desc){
   return s.endsWith('.') ? s : s + '.';
 }
 function tierCount(tier){ return patterns.filter(p => p.tier === tier).length; }
+/* Search the entire catalog, including tiers that are not currently visible. */
+const patternSearch = document.getElementById('pattern-search');
+const patternResults = document.getElementById('pattern-results');
+const searchCount = document.getElementById('search-count');
+const tierNames = {easy:'Easy patterns',medium:'Medium patterns',charts:'Charts and KPIs'};
+const searchAliases = {
+  compare:'vendor decision matrix weighted scorecard criteria products options',
+  bullet:'target actual goal performance threshold',
+  dumbbell:'vendor criteria paired values baseline follow-up difference gap',
+  diverging:'survey likert sentiment satisfaction opinion agreement feedback',
+  smallmultiples:'small multiples trends grouped series time panels'
+};
+function searchPatterns(){
+  const words = patternSearch.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+  if(!words.length) {
+    patternResults.hidden = true;
+    patternResults.replaceChildren();
+    searchCount.textContent = `Search all ${patterns.length} patterns across every tier.`;
+    return;
+  }
+  const matches = patterns.filter(p => {
+    const haystack = [p.name,p.desc,p.best,tierNames[p.tier],searchAliases[p.id] || '',...p.sources.map(s=>s[1])].join(' ').toLocaleLowerCase();
+    return words.every(word=>haystack.includes(word));
+  });
+  searchCount.textContent = matches.length ? `${matches.length} ${matches.length === 1 ? 'pattern matches' : 'patterns match'}. Select one to open its example and prompt.` : 'No matching patterns. Try a broader term such as compare, survey, or trends.';
+  const list = document.createElement('ul');
+  list.className = 'search-results-list';
+  matches.forEach(p=>{
+    const li = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = '#pat-' + p.id;
+    const title = document.createElement('strong'); title.textContent = p.name;
+    const desc = document.createElement('span'); desc.textContent = p.desc;
+    const tier = document.createElement('small'); tier.textContent = tierNames[p.tier] + ' →';
+    link.append(title,desc,tier); li.append(link); list.append(li);
+  });
+  patternResults.replaceChildren(list);
+  patternResults.hidden = matches.length === 0;
+}
+patternSearch.addEventListener('input',searchPatterns);
+document.getElementById('clear-search').addEventListener('click',()=>{
+  patternSearch.value = ''; searchPatterns(); patternSearch.focus();
+});
+patternResults.addEventListener('click',e=>{
+  const link = e.target.closest('a');
+  if(!link) return;
+  requestAnimationFrame(()=>{
+    const heading = document.querySelector(link.getAttribute('href')+' h3');
+    if(heading) { heading.tabIndex=-1; heading.focus({preventScroll:true}); }
+  });
+});
 function mount(tier, elId){
   const el = document.getElementById(elId);
   const items = patterns.filter(p => p.tier === tier);
@@ -1396,6 +1591,7 @@ function mount(tier, elId){
 mount('easy','easyMount');
 mount('medium','mediumMount');
 mount('charts','chartsMount');
+searchPatterns();
 route();
 
 /* ---------- counts ---------- */
