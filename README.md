@@ -30,7 +30,7 @@ The iframe scrolls when its content is taller than the embed. Adjust its height 
 
 Open `index.html` in a browser, or serve this folder with `python3 -m http.server 8000`. The main page contains its own CSS and JavaScript and needs no build step, package installation, external fonts, or charting libraries. The final library-chart pattern describes using Chart.js or D3; it is a placeholder rather than an imported chart library.
 
-GitHub Pages publishes the root of the `main` branch. Keep `index.html`, `favicon.svg`, `licensing.html`, and `.nojekyll` together when hosting a copy.
+GitHub Pages publishes the root of the `main` branch. Keep `index.html`, `favicon.svg`, `licensing.html`, `assets/`, and `.nojekyll` together when hosting a copy. The introduction illustration in `assets/data-display-illustration.webp` was created with the built-in image generation tool.
 
 ## Credits and licenses
 

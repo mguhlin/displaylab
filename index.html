@@ -353,6 +353,13 @@
   .site-header .hero-tagline { color:var(--navy);font-size:1.3rem;font-weight:600;margin-top:14px; }
   .site-header .byline { font-size:.82rem;margin-top:20px; }
   .hero-actions { display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:24px;font-size:.88rem;font-weight:600; }
+  .intro-layout { display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:32px;align-items:center;margin-bottom:30px; }
+  .intro-copy { min-width:0; }
+  .intro-copy .lead { margin-bottom:24px; }
+  .intro-copy .section-intro { margin-bottom:0; }
+  .intro-visual { margin:0;min-width:0; }
+  .intro-visual img { display:block;width:100%;height:auto;border-radius:12px; }
+  @media(max-width:860px) { .intro-layout { grid-template-columns:1fr;gap:24px; } .intro-visual { width:100%;max-width:500px;justify-self:center; } }
   .pattern-finder { padding:24px;background:white;border:1px solid var(--border);border-radius:8px;margin-bottom:36px; }
   .visual-patterns { margin:36px 0;scroll-margin-top:76px; }
   .visual-patterns h2 { color:var(--navy);font-size:1.5rem;line-height:1.25; }
@@ -511,10 +518,22 @@
     <p id="search-count" role="status" aria-live="polite" aria-atomic="true">Search all 36 patterns across every tier.</p>
     <div id="pattern-results" hidden></div>
   </div>
-  <h2 class="section-title">What is a data display pattern?</h2>
-  <p class="lead">A data display pattern is a reusable way of arranging information so a reader can understand it at a glance. The same numbers can land as a wall of text or as a clean set of cards, a bar chart, or a flip card that hides detail until someone wants it. The pattern is the structure, not the data.</p>
+  <div class="intro-layout">
+    <div class="intro-copy">
+      <h2 class="section-title">What is a data display pattern?</h2>
+      <p class="lead">A data display pattern is a reusable way of arranging information so a reader can understand it at a glance. The same numbers can land as a wall of text or as a clean set of cards, a bar chart, or a flip card that hides detail until someone wants it. The pattern is the structure, not the data.</p>
+      <p class="section-intro">Most examples use one HTML file with no build step or backend. Static hosts such as GitHub Pages, Netlify, and Cloudflare can serve these projects. Classroom platforms and embeds may restrict scripts, styles, SVG, or network access. Choose a pattern, then use the Hosting Guide to match its requirements to your destination.</p>
+    </div>
+    <figure class="intro-visual">
+      <img src="assets/data-display-illustration.webp" alt="An educator presents data as a comparison table, bar chart, donut chart, and metric cards." width="1200" height="900" loading="lazy" decoding="async">
+    </figure>
+  </div>
 
-  <p class="section-intro">Most examples use one HTML file with no build step or backend. Static hosts such as GitHub Pages, Netlify, and Cloudflare can serve these projects. Classroom platforms and embeds may restrict scripts, styles, SVG, or network access. Choose a pattern, then use the Hosting Guide to match its requirements to your destination.</p>
+  <section class="visual-patterns" id="visual-patterns" aria-labelledby="visual-patterns-title">
+    <h2 id="visual-patterns-title">Choose by appearance</h2>
+    <p>See a format that fits your idea? Select its graphic to open the example, guidance, and prompt.</p>
+    <div id="visual-patterns-mount"></div>
+  </section>
 
   <div class="stat-strip">
     <div class="stat-pill total"><div class="sp-num" id="countTotal">—</div><div class="sp-lab">Patterns total</div></div>
@@ -535,12 +554,6 @@
     <div class="legend-item"><span class="dot medium"></span> <strong style="color:var(--amber)">Medium</strong> — vanilla JavaScript, watch WordPress</div>
     <div class="legend-item"><span class="dot hard"></span> <strong style="color:var(--red)">Hard</strong> — external library, often stripped or sandboxed</div>
   </div>
-
-  <section class="visual-patterns" id="visual-patterns" aria-labelledby="visual-patterns-title">
-    <h2 id="visual-patterns-title">Choose by appearance</h2>
-    <p>See a format that fits your idea? Select its graphic to open the example, guidance, and prompt.</p>
-    <div id="visual-patterns-mount"></div>
-  </section>
 
   <h3 class="sub-title">Glossary</h3>
   <dl class="glossary">
